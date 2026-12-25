@@ -1,0 +1,24 @@
+# Secrets: Exely keys etc. live only on the server (see api/config.sample.php)
+api/config.php
+.env
+.env.*
+
+# Runtime data written by the PHP backend (keep only the deny rule)
+storage/*
+!storage/.htaccess
+
+# Working materials, not part of the website
+temporary screenshots/
+*.png
+!assets/**/*.png
+Hospitality Plus бриф.txt
+gudapart-project.md
+CLAUDE.md
+SKILL.md
+SKILL canvas.md
+GEMINI_IMAGE_GENERATION.md
+
+# System / tooling
+.DS_Store
+node_modules/
+*.log

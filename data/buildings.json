@@ -1,0 +1,13 @@
+{
+  "_comment": "Site-managed. 'scheme' = position on the homepage schematic map in % (x from left, y from top). 'coords' and 'confirmed' come from the client before launch; distances, ski-in/ski-out and SPA are confirmed per building and are NOT shown until confirmed.",
+  "gondola": { "name": "GoodAura", "label": "Гондола GoodAura", "scheme": { "x": 64, "y": 26 }, "confirmed": false },
+  "items": [
+    { "id": "atrium", "photo": "/assets/img/generated/b-atrium.jpg", "slug": "atrium", "name": "Atrium", "fit": "Для пар и компаний", "scheme": { "x": 46, "y": 40 }, "coords": null, "confirmed": false },
+    { "id": "neo", "photo": "/assets/img/generated/b-neo.jpg", "slug": "neo", "name": "Neo", "fit": "Студии и 1 спальня", "scheme": { "x": 58, "y": 50 }, "coords": null, "confirmed": false },
+    { "id": "alpic", "photo": "/assets/img/generated/b-alpic.jpg", "slug": "alpic", "name": "Alpic", "fit": "Большие семьи", "scheme": { "x": 72, "y": 44 }, "coords": null, "confirmed": false },
+    { "id": "palace", "photo": "/assets/img/generated/b-palace.jpg", "slug": "gudauri-palace", "name": "Gudauri Palace", "fit": "Тихий отдых", "scheme": { "x": 34, "y": 58 }, "coords": null, "confirmed": false },
+    { "id": "four-seasons", "photo": "/assets/img/generated/b-four-seasons.jpg", "slug": "four-seasons", "name": "Four Seasons F1/F2", "fit": "Студии с балконом", "scheme": { "x": 50, "y": 70 }, "coords": null, "confirmed": false },
+    { "id": "loft-2", "photo": "/assets/img/generated/b-loft.jpg", "slug": "loft-2", "name": "Loft 2", "fit": "Семьи с детьми", "scheme": { "x": 68, "y": 66 }, "coords": null, "confirmed": false },
+    { "id": "block-1", "photo": "/assets/img/generated/b-block1.jpg", "slug": "block-1", "name": "Block 1", "fit": "Рядом с кафе", "scheme": { "x": 24, "y": 42 }, "coords": null, "confirmed": false }
+  ]
+}

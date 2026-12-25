@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Бронирование | Gudapart</title>
+  <meta name="description" content="Бронирование апартаментов по прямому тарифу через модуль Exely.">
+  <meta name="theme-color" content="#f5f0e7">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Geologica:wght@400..700&family=Noto+Sans+Georgian:wght@400..700&family=Noto+Sans+Hebrew:wght@400..700&display=swap">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/pages.css">
+  <script type="module" src="/assets/js/pages/booking.js"></script>
+</head>
+<body data-section="booking">
+  <div data-include="header"></div>
+  <main id="main">
+
+    <section class="container page-head">
+      <ol class="breadcrumbs" aria-label="Навигация"><li><a href="/">Главная</a></li><li aria-current="page">Бронирование</li></ol>
+      <h1 class="h1" data-booking-title>Бронирование</h1>
+    </section>
+    <section class="container booking">
+      <div>
+        <p class="reminder" data-reminder hidden><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-calendar"></use></svg><span></span></p>
+        <div class="booking__module" id="tl-booking-form">
+          <strong class="h4">Модуль бронирования Exely</strong>
+          <p class="muted">Подключится здесь, когда будет получен код модуля (<code>contextId</code> в assets/js/config.js). Кнопка «Забронировать» на апартаменте открывает его сразу на нужном номере (<code>room-type</code>).</p>
+        </div>
+      </div>
+      <aside class="booking__aside">
+        <div class="stub-card"><h2 class="h4">Почему напрямую</h2><ul class="stub-list"><li><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-check"></use></svg>Действующий прямой тариф без комиссий площадок</li><li><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-check"></use></svg>Предоплата и правила отмены видны до оплаты</li><li><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-check"></use></svg>Подтверждение через Exely, общение с нашей командой</li></ul></div>
+        <div class="stub-card"><h2 class="h4">Нужна помощь?</h2><p class="muted">Подскажем по датам, группе или оплате.</p><div class="stub-links"><a class="btn btn--whatsapp btn--sm" data-contact="whatsapp" target="_blank" rel="noopener">WhatsApp</a><a class="btn btn--ghost btn--sm" data-contact="telegram" target="_blank" rel="noopener">Telegram</a></div></div>
+      </aside>
+    </section>
+  </main>
+  <div data-include="footer"></div>
+</body>
+</html>

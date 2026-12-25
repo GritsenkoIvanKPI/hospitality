@@ -1,0 +1,53 @@
+# Gudapart — Apache rules (PHP 8+ hosting)
+Options -Indexes
+DirectoryIndex index.html index.php
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# HTTPS + single host
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
+
+# Never serve secrets / internals
+RewriteRule ^(api/config\.php|storage/|cron/|partials/.*\.php) - [F,L]
+
+# --- HOME-ONLY MODE (launch phase) ------------------------------------------
+# Only the homepage is open to visitors: every other page redirects to "/".
+# Assets, data, header/footer partials and the API stay reachable.
+# To open the full site: delete this block and set homeOnly: false in assets/js/config.js.
+RewriteCond %{REQUEST_URI} !^/(index\.html)?$
+RewriteCond %{REQUEST_URI} !^/(assets|data|api|partials)/
+RewriteCond %{REQUEST_URI} !^/(robots\.txt|sitemap\.xml|favicon\.ico)$
+RewriteRule ^ / [R=302,L]
+# -----------------------------------------------------------------------------
+
+# Legacy Exely-site URLs → new pages (fill in the full list after crawling the current site)
+RewriteRule ^(ru-ru|en-gb|ka-ge|uk-ua|de-de|he-il)/?$ / [L,R=301]
+RewriteRule ^[a-z]{2}-[a-z]{2}/contacts/?$ /contacts/ [L,R=301]
+RewriteRule ^[a-z]{2}-[a-z]{2}/special-offers/?$ /booking/ [L,R=301]
+RewriteRule ^[a-z]{2}-[a-z]{2}/rooms/?$ /apartments/ [L,R=301]
+
+# Language prefixes (stage 2): /en/apartments/ → same templates, language from the prefix
+RewriteRule ^(en|uk|ka|de|pl|fr|it|he)/(.*)$ /$2?lang=$1 [QSA,L]
+
+# Permanent apartment & complex links
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^apartments/([a-z0-9-]+)/?$ /apartment.html?slug=$1 [QSA,L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^complexes/([a-z0-9-]+)/?$ /complex.html?slug=$1 [QSA,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set X-Frame-Options "SAMEORIGIN"
+<FilesMatch "\.(css|js|svg|jpg|jpeg|png|webp|woff2)$">
+  Header set Cache-Control "public, max-age=2592000"
+</FilesMatch>
+</IfModule>

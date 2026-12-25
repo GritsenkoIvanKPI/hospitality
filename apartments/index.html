@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Апартаменты в Новом Гудаури: цены и наличие на даты | Gudapart</title>
+  <meta name="description" content="Каталог апартаментов Hospitality Plus в Новом Гудаури: поиск по датам и гостям, тип жилья, реальные фото.">
+  <meta name="theme-color" content="#f5f0e7">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Geologica:wght@400..700&family=Noto+Sans+Georgian:wght@400..700&family=Noto+Sans+Hebrew:wght@400..700&display=swap">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/pages.css">
+  <script type="module" src="/assets/js/pages/catalog.js"></script>
+</head>
+<body data-section="apartments">
+  <div data-include="header"></div>
+  <main id="main">
+
+    <section class="container page-head">
+      <ol class="breadcrumbs" aria-label="Навигация"><li><a href="/">Главная</a></li><li aria-current="page">Апартаменты</li></ol>
+      <h1 class="h1">Апартаменты</h1>
+    </section>
+    <section class="container catalog">
+      <div class="catalog__bar">
+        <div>
+          <form class="search" data-search action="/apartments/" method="get" role="search" aria-label="Поиск апартаментов">
+            <div class="search__cell"><button type="button" class="search__field" data-field="arrival" aria-haspopup="dialog" aria-expanded="false"><span class="search__label">Заезд</span><span class="search__value is-placeholder" data-value="arrival">Выберите дату</span></button></div>
+            <div class="search__cell"><button type="button" class="search__field" data-field="departure" aria-haspopup="dialog" aria-expanded="false"><span class="search__label">Выезд</span><span class="search__value is-placeholder" data-value="departure">Выберите дату</span></button><button type="button" class="search__clear" data-clear-dates hidden aria-label="Сбросить даты"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-close"></use></svg></button></div>
+            <div class="search__cell search__cell--guests"><button type="button" class="search__field" data-field="guests" aria-haspopup="dialog" aria-expanded="false"><span class="search__label">Гости</span><span class="search__value" data-value="guests">2 взрослых</span></button></div>
+            <input type="hidden" name="arrival"><input type="hidden" name="departure"><input type="hidden" name="adults" value="2"><input type="hidden" name="children" value="0">
+            <button type="submit" class="btn btn--accent search__submit">Показать <svg class="icon icon--move" aria-hidden="true"><use href="/assets/img/icons.svg#i-arrow-right"></use></svg></button>
+          </form>
+          <p class="search__hint"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-check"></use></svg> Даты и гости сохраняются, пока вы смотрите апартаменты <a href="#" class="search__reset" data-search-reset hidden>Сбросить всё</a></p>
+        </div>
+        <div class="catalog__filters" data-type-filters role="group" aria-label="Тип жилья"></div>
+        <div class="catalog__summary" data-catalog-summary aria-live="polite"></div>
+      </div>
+      <div class="catalog__grid" data-catalog-grid></div>
+      <p class="muted section--tight">Интерактивная карта с корпусами появится здесь на этапе 2 (координаты из Exely Content API).</p>
+    </section>
+  </main>
+  <div data-include="footer"></div>
+</body>
+</html>

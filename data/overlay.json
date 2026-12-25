@@ -1,0 +1,4 @@
+{
+  "_comment": "Site-managed fields per Exely room type id (what Exely does not store): building, type, number, slug, video, publish flag. Edited in the admin panel; read by cron/sync-exely.php.",
+  "TBD-1001": { "slug": "atrium-studio-512", "building": "atrium", "type": "studio", "number": "512", "video": null, "published": true }
+}

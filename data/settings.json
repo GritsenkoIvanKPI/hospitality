@@ -1,0 +1,15 @@
+{
+  "_comment": "Single source of contacts for the whole site and every language. Edited in the admin panel (stage 3). Empty values are hidden automatically: socials and Google Maps appear only when a verified link is filled in.",
+  "company": "Hospitality Plus LTD",
+  "contacts": {
+    "phone": "+995 599 603 603",
+    "whatsapp": "995599603603",
+    "viber": "+995599603603",
+    "telegram": "MashaTimo",
+    "email": "goodhost.service@gmail.com",
+    "googleMaps": "",
+    "address": "Новый Гудаури, Грузия"
+  },
+  "socials": { "instagram": "", "facebook": "", "tiktok": "", "youtube": "" },
+  "stay": { "checkIn": "15:00", "checkOut": "11:00" }
+}

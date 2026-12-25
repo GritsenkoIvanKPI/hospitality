@@ -1,0 +1,14 @@
+{
+  "_comment": "DEMO texts and photos for the mockup only. Replace with real guest reviews (and photos guests agreed to share) from a confirmed source before launch. Rating/average is not shown until a verified source and review count exist.",
+  "source": "demo",
+  "items": [
+    { "name": "Анна", "meta": "Семья, 2 взрослых и ребёнок", "stay": "Loft 2", "rating": 5, "photo": "/assets/img/generated/rv-1.jpg", "text": "Выбирали корпус по карте — до гондолы действительно оказалось близко. На фото было ровно то, что мы увидели на месте, а команда помогла с трансфером из аэропорта." },
+    { "name": "Giorgi", "meta": "Компания из 6 человек", "stay": "Alpic", "rating": 5, "photo": "/assets/img/generated/rv-2.jpg", "text": "Нужно было два апартамента рядом — написали в WhatsApp, нам подобрали варианты в одном корпусе. Всё быстро, без посредников." },
+    { "name": "Ольга", "meta": "Пара, возвращаемся третий сезон", "stay": "Neo", "rating": 5, "photo": "/assets/img/generated/rv-3.jpg", "text": "Бронируем напрямую уже не первый год: понятные условия, на связи всегда живой человек, а в апартаментах есть всё для готовки после катания." },
+    { "name": "Дмитрий", "meta": "Катались неделю вдвоём", "stay": "Atrium", "rating": 5, "photo": "/assets/img/generated/rv-4.jpg", "text": "Удобно, что у входа есть где оставить ботинки и шлемы, а утром за пару минут уже на склоне. Заселение по времени, ключи передали без ожидания." },
+    { "name": "Нино", "meta": "Семья с двумя детьми", "stay": "Four Seasons F1/F2", "rating": 5, "photo": "/assets/img/generated/rv-5.jpg", "text": "Дети каждое утро завтракали у окна и смотрели на подъёмник. Кухня оснащена полностью, посуды хватило на всех. Обязательно вернёмся." },
+    { "name": "Марк", "meta": "Приехали из Израиля", "stay": "Gudauri Palace", "rating": 5, "photo": "/assets/img/generated/rv-6.jpg", "text": "Отвечали быстро и по делу, подсказали, как добраться из Тбилиси, и встретили на месте. Вечерами вид с балкона — лучшая часть поездки." },
+    { "name": "Екатерина", "meta": "Компания друзей", "stay": "Block 1", "rating": 5, "photo": "/assets/img/generated/rv-7.jpg", "text": "Большая гостиная, где можно собраться всем вместе после катания. Рядом кафе и магазин. Цена при бронировании напрямую оказалась ниже, чем на площадках." },
+    { "name": "Сергей", "meta": "Семья, 4 человека", "stay": "Alpic", "rating": 5, "photo": "/assets/img/generated/rv-8.jpg", "text": "Заказали трансфер вместе с жильём — водитель ждал в аэропорту, помог с лыжами. Апартаменты тёплые и чистые, всё как на фотографиях." }
+  ]
+}
